@@ -1,0 +1,21 @@
+# # train: C:/Users/HP/OneDrive/Desktop/Ai Blood Cells/data/train/images
+# # val: C:/Users/HP/OneDrive/Desktop/Ai Blood Cells/data/valid/images
+# # test: C:/Users/HP/OneDrive/Desktop/Ai Blood Cells/data/test/images
+# path: C:/Users/HP/OneDrive/Desktop/Ai Blood Cells/data
+# train: train/images
+# val: valid/images
+# test: test/images
+
+# nc: 3
+# names: [Platelets, RBC, WBC]
+
+path: data
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names:
+  0: Platelets
+  1: RBC
+  2: WBC
