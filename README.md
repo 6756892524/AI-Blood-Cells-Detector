@@ -50,7 +50,7 @@ AI-Blood-Cell-Detection
 
 🚀 Installation & Run
 1. Clone Repository
-git clone https://github.com/6756892524/AI-Blood-Cells-Detector
+git clone https://github.com/6756892524/AI-Blood-Cells-Detection-And-Counting
 cd AI-Blood-Cell-Detection
 
 2. Install Dependencies
